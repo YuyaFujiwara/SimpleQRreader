@@ -1,0 +1,33 @@
+# IDE
+*.iml
+.idea/
+*.swp
+*~
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local config
+local.properties
+
+# APK / AAB / signing
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Native
+.externalNativeBuild/
+.cxx/
+/captures
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs / crash
+*.log
+*.hprof
